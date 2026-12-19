@@ -1,17 +1,14 @@
 ---
 name: interdoc
-description: "Generate, update, and review AGENTS.md with Oracle critique."
+description: "Deprecated compatibility command redirecting to interwatch:aleph-docs (generate/update/fix mode)."
 ---
 
-# /interdoc
+# /interdoc (Compatibility Command → `interwatch:aleph-docs`)
 
-Run the `interdoc-engine` skill to generate, update, and review AGENTS.md for this repository.
+> **Deprecated:** `/interdoc` has been consolidated into **`interwatch:aleph-docs`** (`generate`, `update`, and `fix` modes). Load and follow **`interwatch:aleph-docs`** instead.
 
 This command should:
-- Detect whether AGENTS.md exists
-- Generate AGENTS.md if missing
-- Update AGENTS.md if present
-- Send to Oracle for independent critique (if available)
-- Apply non-controversial improvements silently
-- Prompt for significant changes
-- Use dry-run mode only when the user explicitly asks
+- Route directly to **`interwatch:aleph-docs`** (`generate` / `update` / `fix` mode)
+- Preserve dry-run mode when explicitly requested by the user
+- Preserve any required independent review gate (optional critique via `interwatch:aleph-docs` `references/review-phase.md`)
+- Fall back to `interdoc:interdoc-engine` (`skills/interdoc/SKILL.md`) and `scripts/drift-fix.sh` only if `interwatch` is not installed
