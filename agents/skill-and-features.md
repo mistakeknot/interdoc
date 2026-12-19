@@ -33,7 +33,7 @@
 
 ## Interwatch Integration
 
-interdoc is a generator target for interwatch's drift-detection framework. When interwatch detects that AGENTS.md has drifted (files renamed/deleted/created, commit threshold exceeded), it dispatches to `interdoc:interdoc-engine` for regeneration. interdoc does not compute drift scores — interwatch owns detection, interdoc owns generation. The `scripts/interdoc-generator.sh` marker file signals generator availability to interwatch's discovery system.
+interdoc is a legacy compatibility plugin whose generation skill has been consolidated into **`interwatch:aleph-docs`** (`generate` mode). When interwatch detects that AGENTS.md has drifted (files renamed/deleted/created, commit threshold exceeded), it dispatches directly to `interwatch:aleph-docs`. The `scripts/drift-fix.sh` deterministic fixer and `interdoc:interdoc-engine` shim remain active during transition.
 
 ## Hooks (Disabled by Default)
 
